@@ -46,6 +46,10 @@ The form saves:
 
 The dashboard keeps polling RS485 while the portal is open. Re-enter setup with the Setup button or by tapping the clock 5 times.
 
+## Register maps
+
+Deye SG05/SG06 holding-register addresses, scales, and write-map placeholders live in [`components/inverter_profiles/maps/`](components/inverter_profiles/maps/). Edit that folder to add a metric or a new inverter profile.
+
 ## Build
 
 ESP-IDF 5.5.x:
