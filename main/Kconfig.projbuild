@@ -1,0 +1,27 @@
+menu "Inverter RS485 dashboard"
+
+    config INV_STALE_TIMEOUT_S
+        int "Telemetry stale timeout (seconds)"
+        default 30
+        range 5 120
+
+    config INV_BACKLIGHT_PCT
+        int "LCD backlight percent"
+        default 80
+        range 0 100
+        help
+            The 5B backlight is on/off. Any value above 0 turns it on.
+
+    config INV_TZ
+        string "POSIX timezone"
+        default "ICT-7"
+
+    config INV_AP_PREFIX
+        string "SoftAP SSID prefix"
+        default "Inv-S3"
+
+    config INV_SETUP_TITLE
+        string "SoftAP portal title"
+        default "Inverter S3 Setup"
+
+endmenu

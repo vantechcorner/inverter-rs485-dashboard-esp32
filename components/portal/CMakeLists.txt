@@ -1,0 +1,19 @@
+idf_component_register(
+    SRCS
+        "app_config.c"
+        "wifi_sta.c"
+        "wifi_prov.c"
+        "ntp_sync.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        nvs_flash
+        esp_wifi
+        esp_event
+        esp_netif
+        esp_http_server
+        esp_timer
+        lwip
+        telemetry
+        inverter_profiles
+)

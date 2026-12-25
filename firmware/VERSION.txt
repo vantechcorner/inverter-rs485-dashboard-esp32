@@ -1,0 +1,10 @@
+date=20261225
+target=esp32s3
+board=ESP32-S3-Touch-LCD-5B
+full_bin=inverter-rs485-dashboard-esp32-full.bin
+full_bytes=1603792
+full_sha256=05F4915F2109B6A7BFD991E493E381430308FED6AEFEA1D6B289FB28623D6870
+app_bin=inverter-rs485-dashboard-esp32-app.bin
+app_bytes=1538256
+app_sha256=D4224F897EC24F66F371327D533197B109861816CD7E63024DE0409B4EB6939C
+flashed=yes
